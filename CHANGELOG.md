@@ -1,3 +1,4 @@
+* 2026-12-08 - AB#288: Upgrade NuGet packages.
 * 2026-10-19 - AB#227: Upgrade NuGet packages.
 * 2026-10-19 - AB#227: Saving configuration forms without encryption.
 * 2026-10-19 - AB#227: Dynamically determine solution folder in tests.
