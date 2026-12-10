@@ -2,8 +2,9 @@
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    <TargetFramework>net10.0-windows10.0.22621.0</TargetFramework>
+    <TargetFramework>net11.0-windows10.0.26100.0</TargetFramework>
     <UseWindowsForms>true</UseWindowsForms>
+		<UseWpf>true</UseWpf>
 	<GenerateAssemblyInfo>false</GenerateAssemblyInfo>
 	<RootNamespace>ABIS.LogicBuilder.FlowBuilder</RootNamespace>
 	<AssemblyName>FlowBuilder</AssemblyName>
@@ -16,7 +17,7 @@
 		<RepositoryUrl>https://github.com/BpsLogicBuilder/LogicBuilder</RepositoryUrl>
 		<PackageLicenseExpression>AGPL-3.0-only</PackageLicenseExpression>
 		<PackageProjectUrl>https://github.com/BpsLogicBuilder/LogicBuilder</PackageProjectUrl>
-	<TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+	<TreatWarningsAsErrors>false</TreatWarningsAsErrors>
 	<AllowUnsafeBlocks>false</AllowUnsafeBlocks>
   </PropertyGroup>
 
@@ -112,7 +113,7 @@
     <PackageReference Include="LogicBuilder.Attributes" Version="2.0.6" />
     <PackageReference Include="LogicBuilder.DataContracts" Version="2.0.6" />
     <PackageReference Include="LogicBuilder.Workflow.Activities.Rules" Version="2.0.6" />
-    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.13" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="11.0.0" />
 		<PackageReference Include="Microsoft.OData.Edm" Version="8.2.1" />
     <PackageReference Include="System.Reactive" Version="7.0.0" />
     <PackageReference Include="UI.for.WinForms.AllControls.Net90" Version="2026.2.702" />

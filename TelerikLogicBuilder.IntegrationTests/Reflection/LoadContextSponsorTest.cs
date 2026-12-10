@@ -46,7 +46,7 @@ namespace TelerikLogicBuilder.IntegrationTests.Reflection
                         "App01",
                         "App01",
                         "Contoso.Test.Flow.dll",
-                        @$"{ProjectDirectory.GetSolutionPath()}\Contoso.Test.Flow\bin\x64\Debug\netstandard2.0",
+                        @$"{ProjectDirectory.GetSolutionPath()}\Contoso.Test.Flow\bin\x86\Debug\netstandard2.0",
                         ABIS.LogicBuilder.FlowBuilder.Enums.RuntimeType.NetCore,
                         new List<string>(),
                         "Contoso.Test.Flow.FlowActivity",
