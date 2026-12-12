@@ -124,10 +124,10 @@
 
   <ItemGroup>
     <PackageReference Include="LogicBuilder.App.Spa.Forms.Parameters" Version="1.0.4" />
-		<PackageReference Include="LogicBuilder.App.Utils" Version="1.0.8" />
+		<PackageReference Include="LogicBuilder.App.Utils" Version="1.0.9" />
     <PackageReference Include="LogicBuilder.Forms.Parameters" Version="2.2.0" />
     <PackageReference Include="LogicBuilder.RulesDirector" Version="2.0.6" />
-    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.13" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.0" />
   </ItemGroup>
 
   <ItemGroup>
